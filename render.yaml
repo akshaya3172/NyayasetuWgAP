@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: nyayasetu-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install --no-cache-dir -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        value: sqlite:///./nyayasetu.db
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://your-app.vercel.app,http://localhost:5173
+      - key: QUANTUM_BACKEND_MODE
+        value: simulator
+      - key: QISKIT_MAX_QUBITS
+        value: "8"
