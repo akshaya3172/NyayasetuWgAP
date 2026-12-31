@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+!**/.env.example
+
+# Node / Frontend
+node_modules/
+dist/
+.vercel/
+*.log
+
+# Local Database & User Uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+
+# Backups & Duplicate Snapshots
+*.zip
+Nyayasetu_Project_Complete/
+Nyayasetu_Vercel_Ready/
+welfare-subsidy-allocator/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
